@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Noto Sans SC", system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #F5F0EB;
+  color: #2D2D2D;
+  min-height: 100vh;
+}
+
+::selection {
+  background-color: #C4704B;
+  color: #fff;
+}
+
+input::placeholder {
+  color: #B5A08A;
+}
+
+.line-through-animated {
+  text-decoration: line-through;
+  text-decoration-color: #8B9E7E;
+  text-decoration-thickness: 1.5px;
+}
